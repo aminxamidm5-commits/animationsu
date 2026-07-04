@@ -1,0 +1,188 @@
+*{
+  padding: 0;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f0f8ff;
+}
+img{
+  width: 100px;
+  height: 100px;
+}
+.img2{
+  width: 300px;
+  height: 300px;
+  border-radius: 1000px;
+}
+.section_ball{
+  display: flex;
+}
+
+/* 1. Прыгающий мяч */
+.ball_2 {
+  width: 100px;
+  height: 100px;
+  background: red;
+  border-radius: 50%;
+  margin: 150px auto;
+  animation: bounc 1s infinite;
+}
+@keyframes bounc {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(100px); }
+  100% { transform: translateY(0); }
+}
+
+.ball {
+  width: 100px;
+  height: 100px;
+  background: red;
+  border-radius: 50%;
+  margin: 150px auto;
+  animation: bounce 2s infinite;
+}
+@keyframes bounce {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(100px); }
+  100% { transform: translateY(0); }
+
+}
+
+/* 2. Бегущий квадрат */
+.runner {
+  width: 100px;
+  height: 100px;
+  background: green;
+  margin: 150px auto;
+  animation: run 2s infinite linear;
+}
+@keyframes run {
+  0% { transform: translateX(-200px); }
+  50%{ background-image: url(https://s.yimg.com/fz/api/res/1.2/Gp18kkgiaBD_IuTO6lPJtw--~C/YXBwaWQ9c3JjaGRkO2ZpPWZpbGw7aD00MTI7cHhvZmY9NTA7cHlvZmY9MTAwO3E9ODA7c3M9MTt3PTM4OA--/https://i.pinimg.com/736x/61/71/17/6171171efadba2cdc227eb7d376c611b.jpg);
+  width: 500px;
+  height: 400px;}
+  100% { transform: translateX(200px); }
+}
+
+/* 3. Крутящийся квадрат */
+.spinner {
+  width: 300px;
+  height: 300px;
+  background: blue;
+  border-radius: 1000px;
+  margin: 150px auto;
+  animation: spin 2s infinite linear;
+}
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* 4. Пульсирующий круг */
+.pulse {
+  width: 100px;
+  height: 100px;
+  background: rgb(0, 0, 0);
+  border-radius: 50%;
+  margin: 150px auto;
+  animation: pulse 1.5s infinite;
+}
+@keyframes pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.3); opacity: 0.7; }
+}
+
+/* 5. Радужный текст */
+.rainbow {
+  font-size: 30px;
+  font-weight: bold;
+  margin: 150px auto;
+  animation: rainbow 3s infinite ;
+}
+@keyframes rainbow {
+  0% { color: red; }
+  20% { color: orange; }
+  40% { color: yellow; }
+  60% { color: green; }
+  80% { color: blue; }
+  100% { color: violet; }
+}
+
+/* ------------------ ЧУТЬ СЛОЖНЕЕ ------------------ */
+
+/* 6. Меняющий форму квадрат */
+.morph {
+  width: 100px;
+  height: 100px;
+  background: teal;
+  margin: 150px auto;
+  animation: morph 3s infinite alternate;
+}
+@keyframes morph {
+  0% { border-radius: 0%; background: teal; }
+  50% { border-radius: 50%; background: orange; }
+  100% { border-radius: 20%; background: crimson; }
+}
+
+/* 7. Двигающаяся волна */
+.wave {
+  width: 200px;
+  height: 20px;
+  background: linear-gradient(90deg, rgb(255, 230, 0), rgb(248, 0, 0), rgb(255, 230, 0));
+  margin: 150px auto;
+  animation: wave 2s infinite linear;
+  background-size: 200% 100%;
+}
+@keyframes wave {
+  0% { background-position: 0 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* 8. Летающий круг по траектории */
+.orbit {
+  width: 60px;
+  height: 60px;
+  background: gold;
+  border-radius: 50%;
+  margin: 200px auto;
+  position: relative;
+  animation: orbit 4s infinite linear;
+}
+@keyframes orbit {
+  0%   { transform: translate(0, 0); }
+  25%  { transform: translate(100px, 0); }
+  50%  { transform: translate(100px, 100px); }
+  75%  { transform: translate(0, 100px); }
+  100% { transform: translate(0, 0); }
+}
+
+/* 9. Мигающий квадрат */
+.blink {
+  width: 60px;
+  height: 60px;
+  background: rgb(0, 255, 238);
+  margin: 150px auto;
+  animation: blink 1s infinite;
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* 10. Двигающийся текст */
+.slide-text {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 150px auto;
+  display: inline-block;
+  animation: slide 5s infinite;
+}
+@keyframes slide {
+  0%   { transform: translateX(-200px); opacity: 0; }
+  50%  { transform: translateX(0); opacity: 1; }
+  100% { transform: translateX(200px); opacity: 0; }
+}
+.img3{
+  width: 500px;
+  height: 500px;
+}
